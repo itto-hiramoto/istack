@@ -1,0 +1,7 @@
+{
+  "name": "itto-plugins",
+  "owner": { "name": "itto-hiramoto" },
+  "plugins": [
+    { "name": "itto", "source": "./plugins/itto", "description": "Design procedure and naming rules" }
+  ]
+}

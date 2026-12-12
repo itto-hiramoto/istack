@@ -23,6 +23,10 @@ It leaves out two kinds of decision:
 If there is no agreed spec, write one first with `/itto:spec`. v1 is minimal: no type,
 field, parameter or function that the spec does not need.
 
+The project is built in steps, each ending with something that works end to end. Design
+only what the next step needs. A step is as large as the user can understand and verify
+at once; it does not need to be tiny.
+
 1. **Read the spec** for the part being designed.
 2. **Check feasibility.** Where the design depends on an external library or format,
    install the pinned version in the scratchpad and confirm the needed data is

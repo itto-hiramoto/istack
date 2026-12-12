@@ -19,6 +19,11 @@ Anything else is decided inside one part, in its design (`/itto:design`).
 v1 is minimal: only what the user can fully understand and what the core result needs.
 No options, modes, helper commands, or features nothing uses.
 
+The spec itself is minimal too: it fixes only the decisions the criteria above require
+and leaves everything else to the parts' designs. It grows with the project: it first
+covers what the first working end-to-end version needs, and is extended as features are
+added.
+
 1. **Understand the goal with the user.** Ask, one decision at a time, until you can
    state the result in one sentence. Explain unfamiliar domain concepts from basics
    with small numeric examples. Do not decide for the user what they want.

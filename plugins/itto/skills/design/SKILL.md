@@ -9,7 +9,7 @@ The spec says *what*; the design says *how*, in terms of the actual libraries an
 v1 is minimal: no options, modes, helper features, or checks that nothing concrete needs.
 
 1. **Read the spec section** the design must satisfy, and the file formats it reads or
-   writes.
+   writes. If there is no agreed spec, write one first with `/itto:spec`.
 2. **Run the real thing.** Install the pinned library versions into the scratchpad and
    call the APIs the design will use. Record surprises (values that differ from the
    spec's examples, fuzzy lookups, array vs scalar returns, float noise). Do not write

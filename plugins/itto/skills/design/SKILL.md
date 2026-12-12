@@ -21,6 +21,10 @@ It leaves out two kinds of decision:
 - decisions that meet the spec's criteria in `../spec/SKILL.md`: they belong in the
   spec.
 
+The goal is a design the user agrees to, not a file. For a task small enough to design
+and implement in one session, write it in the conversation and implement it right after
+the user agrees. Write a file only when the design must outlive the session.
+
 If there is no agreed spec, write one first with `/itto:spec`. v1 is minimal: no type,
 field, parameter or function that the spec does not need.
 
@@ -32,10 +36,10 @@ at once; it does not need to be tiny.
 2. **Check feasibility.** Where the design depends on an external library or format,
    install the pinned version in the scratchpad and confirm the needed data is
    reachable. What you learn about *how* goes into the implementation, not the design.
-3. **Write the draft in the scratchpad**: the types, names, signatures and contracts
-   above, and nothing else.
-4. **Adversarial review by a subagent.** Give it the draft, the spec and anything from
-   step 2, and forbid it to edit them. Ask it to:
+3. **Write the draft**, in the conversation or, if it will become a file, in the
+   scratchpad: the types, names, signatures and contracts above, and nothing else.
+4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file),
+   the spec and anything from step 2, and forbid it to edit them. Ask it to:
    - check every input and output in the spec is covered by some signature;
    - check each contract is precise enough to test, and that every failure has a
      defined outcome;
@@ -49,4 +53,5 @@ at once; it does not need to be tiny.
 5. **Apply findings with judgment.** Anything that changes the spec is the user's
    decision.
 6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
-   the review changed and the open decisions, and ask where the design should live.
+   the review changed and the open decisions. If the design becomes a file, ask where it
+   should live.

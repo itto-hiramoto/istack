@@ -16,6 +16,10 @@ A decision belongs here if either holds:
 
 Anything else is decided inside one part, in its design (`/itto:design`).
 
+The goal is a spec the user agrees to, not a file. For a task small enough to specify,
+design and implement in one session, write it in the conversation. Write a file only
+when the spec must outlive the session, for example for later sessions or other people.
+
 v1 is minimal: only what the user can fully understand and what the core result needs.
 No options, modes, helper commands, or features nothing uses.
 
@@ -29,7 +33,8 @@ added.
    with small numeric examples. Do not decide for the user what they want.
 2. **Check facts before writing them.** For each external tool, library and data
    source the spec names: its role, version and license. Read the source or run it.
-3. **Write the draft in the scratchpad**, covering only what applies:
+3. **Write the draft**, in the conversation or, if it will become a file, in the
+   scratchpad. Cover only what applies:
    - what the project does, in a few sentences;
    - the flow from input to output, and which tool or component does each step;
    - the technologies used and what each is used for;
@@ -40,8 +45,8 @@ added.
    - how to tell that the result is right;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
-4. **Adversarial review by a subagent.** Give it the draft and the sources from step 2,
-   and forbid it to edit them. Ask it to:
+4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file)
+   and the sources from step 2, and forbid it to edit them. Ask it to:
    - check that a reader new to the project gets the overview at a glance;
    - flag any decision that meets neither criterion above: it belongs in that part's
      design;
@@ -54,4 +59,5 @@ added.
 5. **Apply findings with judgment.** Anything that changes what is built is the user's
    decision: bring it to them rather than applying it.
 6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
-   the review changed and the open decisions. Commit only after the user agrees.
+   the review changed and the open decisions. If the spec becomes a file, commit it only
+   after the user agrees.

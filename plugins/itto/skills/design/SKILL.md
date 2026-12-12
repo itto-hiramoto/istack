@@ -15,8 +15,9 @@ module) of the project. It fixes the shape the code must have:
 
 It leaves out two kinds of decision:
 
-- how a function does its work: no algorithm steps, library calls or numeric tricks.
-  Implementation must be free to change without the design changing;
+- how a function does its work: anything that can change without changing what the
+  part returns, writes or reports. A decision visible from outside the part belongs in
+  the design even if it looks like a detail;
 - decisions that meet the spec's criteria in `../spec/SKILL.md`: they belong in the
   spec.
 

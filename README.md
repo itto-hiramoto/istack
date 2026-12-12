@@ -3,7 +3,8 @@
 Claude Code plugin marketplace with one plugin, `itto`:
 
 - `/itto:spec`: write a project's spec with the user.
-- `/itto:design`: design one step of the spec, then implement it.
+- `/itto:design`: design one step of the spec.
+- `/itto:implement`: implement a designed step and open a pull request for review.
 - `/itto:proofread`: proofread a document.
 - Naming rules, added to every session by a `SessionStart` hook.
 

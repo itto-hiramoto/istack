@@ -1,6 +1,6 @@
 ---
 name: design
-description: Write the design (設計書) of one step of a spec — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, proofread it with /itto:proofread, then implement and check the step. Use when the user asks to design (設計) a component before implementing it.
+description: Write the design (設計書) of one step of a spec — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component before implementing it.
 ---
 
 # Design
@@ -12,7 +12,9 @@ shape the code must have:
 - data structures: types, their fields and the invariants they hold;
 - names of modules, types, interfaces and functions;
 - function signatures (argument and return types) and contracts: preconditions, what is
-  guaranteed on return, and how each failure is reported.
+  guaranteed on return, and how each failure is reported;
+- the tests and CI checks the step adds: which contracts and which of the spec's checks
+  for the step they verify, and how CI runs them.
 
 It leaves out two kinds of decision:
 
@@ -41,6 +43,8 @@ be tiny.
 4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file),
    the spec and anything from step 2, and forbid it to edit them. Ask it to:
    - check every input and output in the spec is covered by some signature;
+   - check the tests and CI checks cover every contract and the spec's checks for the
+     step;
    - check each contract is precise enough to test, and that every failure has a
      defined outcome;
    - flag implementation that leaked into the design;
@@ -55,6 +59,4 @@ be tiny.
 6. **Proofread with `/itto:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
-7. **Implement** once the user agrees, and check it with the step's checks from the
-   spec and with tests of the contracts. Then design the next step. If a step needs the
-   spec to change, go back to `/itto:spec` first.
+7. **Hand it to `/itto:implement`** once the user agrees.

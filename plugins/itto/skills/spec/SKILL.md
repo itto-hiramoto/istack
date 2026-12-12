@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, then have a subagent attack it and show it to the user. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
+description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, have a subagent attack it, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
 ---
 
 # Spec
@@ -48,6 +48,5 @@ No options, modes, helper commands, or features nothing uses.
      evidence.
 5. **Apply findings with judgment.** Anything that changes what is built is the user's
    decision: bring it to them rather than applying it.
-6. **Proofread** with `/itto:proofread`.
-7. **Show the user** the spec, what the review changed, and the open decisions. Commit it
-   only after they agree.
+6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
+   the review changed and the open decisions. Commit only after the user agrees.

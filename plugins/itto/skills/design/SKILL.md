@@ -1,6 +1,6 @@
 ---
 name: design
-description: Write the design (設計書) of one part of a project — the detailed decisions inside that part: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, then proofread and show it to the user. Use when the user asks to design (設計) a component before implementing it.
+description: Write the design (設計書) of one part of a project — the detailed decisions inside that part: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, and finish with /itto:proofread. Use when the user asks to design (設計) a component before implementing it.
 ---
 
 # Design
@@ -43,6 +43,5 @@ field, parameter or function that the spec does not need.
      evidence.
 5. **Apply findings with judgment.** Anything that changes the spec is the user's
    decision.
-6. **Proofread** with `/itto:proofread`.
-7. **Show the user** the design, what the review changed, and the open decisions. Ask
-   where it should live.
+6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
+   the review changed and the open decisions, and ask where the design should live.

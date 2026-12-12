@@ -10,8 +10,8 @@ different pattern for a kind of name, follow that one everywhere rather than mix
 - **Booleans read as a yes/no question**: start with a verb such as `is_`, `has_`,
   `can_`, `should_`. Never a bare noun (`stop`) or adjective (`estimated`).
 - **Quantities with a unit carry the unit as a suffix**: `_mm`, `_m`, `_deg`, `_px`.
-  Either every quantity in a file has one or the file's unit is fixed by its format;
-  never a mix.
+  Within a file, either every quantity has one or none does (the format then states
+  the unit).
 - **Say which measure it is** when it could be read two ways: `_diameter_` or
   `_radius_`, not just `blur`.
 - **One word, one meaning** within a project: if two fields would share a word for

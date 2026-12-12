@@ -5,19 +5,20 @@ description: Write the design (設計書) of one part of a project — the detai
 
 # Design
 
-The design holds the detailed decisions inside one part, within what the spec fixes
-for the whole project. A decision belongs in the spec instead if another part depends
-on it, or if changing it changes what the output means rather than only its accuracy
-or speed.
-It fixes the shape the code must have:
+The design holds the detailed decisions inside one part (one tool, component or
+module) of the project. It fixes the shape the code must have:
 
 - data structures: types, their fields and the invariants they hold;
 - names of modules, types, interfaces and functions;
 - function signatures (argument and return types) and contracts: preconditions, what is
   guaranteed on return, and how each failure is reported.
 
-It does not say how a function does its work: no algorithm steps, library calls or
-numeric tricks. Implementation must be free to change without the design changing.
+It leaves out two kinds of decision:
+
+- how a function does its work: no algorithm steps, library calls or numeric tricks.
+  Implementation must be free to change without the design changing;
+- decisions that meet the spec's criteria in `../spec/SKILL.md`: they belong in the
+  spec.
 
 If there is no agreed spec, write one first with `/itto:spec`. v1 is minimal: no type,
 field, parameter or function that the spec does not need.
@@ -34,8 +35,7 @@ field, parameter or function that the spec does not need.
    - check each contract is precise enough to test, and that every failure has a
      defined outcome;
    - flag implementation that leaked into the design;
-   - flag any decision another part depends on, or that changes what the output means:
-     it belongs in the spec;
+   - flag any decision that meets the spec's criteria: it belongs in the spec;
    - for every type, field, parameter and function, ask "what breaks if this is
      deleted?" and recommend deletion if nothing concrete does;
    - check every name against the naming rules in this plugin's `naming.md`;

@@ -1,4 +1,4 @@
 {
   "name": "itto",
-  "description": "Spec, design and proofreading procedures (/itto:spec, /itto:design, /itto:proofread) and naming rules loaded at session start"
+  "description": "Skills for writing a spec, a design and proofreading, and naming rules loaded at session start"
 }

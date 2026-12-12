@@ -5,9 +5,9 @@ description: Write or revise the spec (仕様書) of a project with the user —
 
 # Spec
 
-The spec holds the decisions every part's design builds on. A reader should see at a
-glance what the project is, how it runs from input to output, and what it uses. It is
-agreed with the user.
+The spec holds the decisions every part's design builds on. A part is one tool,
+component or module of the project. A reader should see at a glance what the project
+is, how it runs from input to output, and what it uses. It is agreed with the user.
 
 A decision belongs here if either holds:
 
@@ -31,15 +31,15 @@ No options, modes, helper commands, or features nothing uses.
    - what goes in and what comes out;
    - conventions more than one part relies on: formats of files passed between parts,
      units, coordinate systems, terms;
-   - the model: the decisions that fix what the output means;
+   - the model;
    - how to tell that the result is right;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
 4. **Adversarial review by a subagent.** Give it the draft and the sources from step 2,
    and forbid it to edit them. Ask it to:
    - check that a reader new to the project gets the overview at a glance;
-   - flag any decision that only one part uses and that does not change what the output
-     means: it belongs in that part's design;
+   - flag any decision that meets neither criterion above: it belongs in that part's
+     design;
    - find contradictions between sections and with the cited sources;
    - for every feature and sentence, ask "what breaks if this is deleted?" and
      recommend deletion or moving to "does not do" if nothing concrete does;

@@ -2,6 +2,6 @@
   "name": "itto-plugins",
   "owner": { "name": "itto-hiramoto" },
   "plugins": [
-    { "name": "itto", "source": "./plugins/itto", "description": "Spec, design and proofreading procedures and naming rules" }
+    { "name": "itto", "source": "./plugins/itto" }
   ]
 }

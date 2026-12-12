@@ -1,12 +1,13 @@
 ---
 name: design
-description: Write the design (設計書) of one part of a project — the detailed decisions inside that part: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, and finish with /itto:proofread. Use when the user asks to design (設計) a component before implementing it.
+description: Write the design (設計書) of one step of a spec — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, proofread it with /itto:proofread, then implement and check the step. Use when the user asks to design (設計) a component before implementing it.
 ---
 
 # Design
 
-The design holds the detailed decisions inside one part (one tool, component or
-module) of the project. It fixes the shape the code must have:
+A design covers one step of the spec's step list. It holds the detailed decisions the
+step needs inside the parts (tools, components or modules) it touches. It fixes the
+shape the code must have:
 
 - data structures: types, their fields and the invariants they hold;
 - names of modules, types, interfaces and functions;
@@ -28,11 +29,10 @@ the user agrees. Write a file only when the design must outlive the session.
 If there is no agreed spec, write one first with `/itto:spec`. v1 is minimal: no type,
 field, parameter or function that the spec does not need.
 
-The project is built in steps, each ending with something that works end to end. Design
-only what the next step needs. A step is as large as the user can understand and verify
-at once; it does not need to be tiny.
+A step is as large as the user can understand and verify at once; it does not need to
+be tiny.
 
-1. **Read the spec** for the part being designed.
+1. **Read the spec** for the step being designed.
 2. **Check feasibility.** Where the design depends on an external library or format,
    install the pinned version in the scratchpad and confirm the needed data is
    reachable. What you learn about *how* goes into the implementation, not the design.
@@ -52,6 +52,9 @@ at once; it does not need to be tiny.
      evidence.
 5. **Apply findings with judgment.** Anything that changes the spec is the user's
    decision.
-6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
+6. **Proofread with `/itto:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
+7. **Implement** once the user agrees, and check it with the step's checks from the
+   spec and with tests of the contracts. Then design the next step. If a step needs the
+   spec to change, go back to `/itto:spec` first.

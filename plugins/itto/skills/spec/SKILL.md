@@ -5,16 +5,17 @@ description: Write or revise the spec (仕様書) of a project with the user —
 
 # Spec
 
-The spec holds the decisions every part's design builds on. A part is one tool,
-component or module of the project. A reader should see at a glance what the project
-is, how it runs from input to output, and what it uses. It is agreed with the user.
+The spec holds the decisions every step's design builds on. A reader should see at a
+glance what the project is, how it runs from input to output, and what it uses. It is
+agreed with the user.
 
-A decision belongs here if either holds:
+The project is made of parts: tools, components or modules. A decision belongs in the
+spec if either holds:
 
 - more than one part depends on it;
 - changing it changes what the output means (the model), not only its accuracy or speed.
 
-Anything else is decided inside one part, in its design (`/itto:design`).
+Anything else is decided in the design of the step that needs it (`/itto:design`).
 
 The goal is a spec the user agrees to, not a file. For a task small enough to specify,
 design and implement in one session, write it in the conversation. Write a file only
@@ -24,7 +25,7 @@ v1 is minimal: only what the user can fully understand and what the core result 
 No options, modes, helper commands, or features nothing uses.
 
 The spec itself is minimal too: it fixes only the decisions the criteria above require
-and leaves everything else to the parts' designs. It grows with the project: it first
+and leaves everything else to the steps' designs. It grows with the project: it first
 covers what the first working end-to-end version needs, and is extended as features are
 added.
 
@@ -43,13 +44,16 @@ added.
      units, coordinate systems, terms;
    - the model;
    - how to tell that the result is right;
+   - the steps: the order in which the project is built, and for each step what works
+     end to end when it is done and how to check it. A task small enough for one session
+     has one step;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
 4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file)
    and the sources from step 2, and forbid it to edit them. Ask it to:
    - check that a reader new to the project gets the overview at a glance;
-   - flag any decision that meets neither criterion above: it belongs in that part's
-     design;
+   - flag any decision that meets neither criterion above: it belongs in the design of
+     the step that needs it;
    - find contradictions between sections and with the cited sources;
    - for every feature and sentence, ask "what breaks if this is deleted?" and
      recommend deletion or moving to "does not do" if nothing concrete does;
@@ -60,4 +64,4 @@ added.
    decision: bring it to them rather than applying it.
 6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
-   after the user agrees.
+   after the user agrees. Then take the first step to `/itto:design`.

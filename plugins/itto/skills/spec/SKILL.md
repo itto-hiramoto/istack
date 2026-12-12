@@ -1,15 +1,16 @@
 ---
 name: spec
-description: Write or revise the spec (仕様書) of a project or feature with the user — an at-a-glance overview of what it is, how it runs and what it uses — keeping v1 minimal, then have a subagent attack it and show it to the user. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
+description: Write or revise the spec (仕様書) of a project with the user — the decisions shared across the whole project, readable at a glance — keeping v1 minimal, then have a subagent attack it and show it to the user. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
 ---
 
 # Spec
 
-A reader of the spec should see at a glance what the project is, how it runs from
-input to output, and what technologies it uses. It is agreed with the user.
+The spec holds the decisions shared across the whole project: anything more than one
+part depends on. A reader should see at a glance what the project is, how it runs from
+input to output, and what it uses. It is agreed with the user.
 
-It does not contain design (data structures, names of types and functions, signatures)
-or implementation. Those come later, in `/itto:design` and in the code.
+A decision used inside only one part belongs to that part's design (`/itto:design`),
+not here.
 
 v1 is minimal: only what the user can fully understand and what the core result needs.
 No options, modes, helper commands, or features nothing uses.
@@ -23,14 +24,16 @@ No options, modes, helper commands, or features nothing uses.
    - what the project does, in a few sentences;
    - the flow from input to output, and which tool or component does each step;
    - the technologies used and what each is used for;
-   - what goes in and what comes out, at the level a user needs to run it;
+   - what goes in and what comes out;
+   - conventions more than one part relies on: formats of files passed between parts,
+     units, coordinate systems, terms;
    - how to tell that the result is right;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
 4. **Adversarial review by a subagent.** Give it the draft and the sources from step 2,
    and forbid it to edit them. Ask it to:
    - check that a reader new to the project gets the overview at a glance;
-   - flag detail that belongs in the design or the code;
+   - flag any decision used by only one part: it belongs in that part's design;
    - find contradictions between sections and with the cited sources;
    - for every feature and sentence, ask "what breaks if this is deleted?" and
      recommend deletion or moving to "does not do" if nothing concrete does;

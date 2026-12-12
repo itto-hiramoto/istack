@@ -1,11 +1,13 @@
 ---
 name: design
-description: Write the design (設計書) for one part of an agreed spec — data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, then proofread and show it to the user. Use when the user asks to design (設計) a component before implementing it.
+description: Write the design (設計書) of one part of a project — the detailed decisions inside that part: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, then proofread and show it to the user. Use when the user asks to design (設計) a component before implementing it.
 ---
 
 # Design
 
-The design fixes the shape the code must have:
+The design holds the detailed decisions inside one part, within what the spec fixes
+for the whole project. A decision another part also depends on belongs in the spec.
+It fixes the shape the code must have:
 
 - data structures: types, their fields and the invariants they hold;
 - names of modules, types, interfaces and functions;
@@ -30,6 +32,7 @@ field, parameter or function that the spec does not need.
    - check each contract is precise enough to test, and that every failure has a
      defined outcome;
    - flag implementation that leaked into the design;
+   - flag any decision another part also depends on: it belongs in the spec;
    - for every type, field, parameter and function, ask "what breaks if this is
      deleted?" and recommend deletion if nothing concrete does;
    - check every name against the naming rules in this plugin's `naming.md`;

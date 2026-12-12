@@ -48,7 +48,6 @@ No options, modes, helper commands, or features nothing uses.
      evidence.
 5. **Apply findings with judgment.** Anything that changes what is built is the user's
    decision: bring it to them rather than applying it.
-6. **Proofread**: cut sentences that defend a decision rather than state it; the reasons
-   go in the commit message.
+6. **Proofread** with `/itto:proofread`.
 7. **Show the user** the spec, what the review changed, and the open decisions. Commit it
    only after they agree.

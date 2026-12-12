@@ -43,6 +43,6 @@ field, parameter or function that the spec does not need.
      evidence.
 5. **Apply findings with judgment.** Anything that changes the spec is the user's
    decision.
-6. **Proofread**: cut sentences that defend the design rather than describe it.
+6. **Proofread** with `/itto:proofread`.
 7. **Show the user** the design, what the review changed, and the open decisions. Ask
    where it should live.

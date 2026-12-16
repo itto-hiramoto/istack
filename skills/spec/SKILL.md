@@ -31,7 +31,9 @@ added.
 
 1. **Understand the goal with the user.** Ask, one decision at a time, until you can
    state the result in one sentence. Explain unfamiliar domain concepts from basics
-   with small numeric examples. Do not decide for the user what they want.
+   with small numeric examples. Do not decide for the user what they want. Then say the
+   result and the problem it solves in your own words, and go on only when the user
+   confirms it.
 2. **Check facts before writing them.** For each external tool, library and data
    source the spec names: its role, version and license. Read the source or run it.
 3. **Write the draft**, in the conversation or, if it will become a file, in the
@@ -61,8 +63,8 @@ added.
      around another part;
    - check every name against the naming rules in this plugin's `naming.md`.
 
-   Add the tags [詳細すぎ] for decisions that belong in a design and [複雑] for needless complexity.
-   Anything that changes what is built is the user's decision.
+   Add the tags [詳細すぎ] for decisions that belong in a design and [複雑] for needless
+   complexity. Anything that changes what is built is the user's decision.
 5. **Finish with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
    after the user agrees. Then take the first step to `/itto-skills:design`.

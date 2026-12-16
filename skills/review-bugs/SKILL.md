@@ -32,6 +32,10 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
    - **gaps**: what the spec or design asks for and the change does not do, and rules of
      the project it breaks.
 
+   Then to name the fact the change is safe because of, if there is one, such as "this
+   function is only called with a saved id", and to prove it: by a harmless run of the real
+   code if possible, otherwise by the lines that show it.
+
    And to report this way:
    - only what the change causes or exposes;
    - not a breakage that is clearly the purpose of the change, unless its author seems
@@ -39,12 +43,13 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
    - for each finding the file and line, the input or situation that triggers it, what
      then happens, and how serious that is, without overstating it;
    - nothing that rests on an open "if" that reading or a harmless run could settle.
-     What it could not settle goes in a separate list with the reason;
+     What it could not settle, including an unproven fact from above, goes in a separate
+     list of open points with the reason;
    - for a pull request, read its comments only after finishing its own review, then add
      the valid points it missed and say where they came from.
 
    Having no findings is a valid result.
 3. **Check each finding yourself**: follow it in the code or reproduce it without
    touching shared environments, and drop the ones that do not hold.
-4. **Hand the findings to `/itto-skills:review`**, or report them to the user if it did not
-   call this skill.
+4. **Hand the findings, the fact the change is safe because of and the open points to
+   `/itto-skills:review`**, or report them to the user if it did not call this skill.

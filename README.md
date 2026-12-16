@@ -6,16 +6,17 @@ My skills and rules for Claude Code, installed as one plugin, `itto-skills`:
 - `/itto-skills:design`: design one step of the spec, or a change described in an issue.
 - `/itto-skills:implement`: implement what was designed and open a pull request for review.
 - `/itto-skills:review`: review a code change with the two skills below and the built-in `/code-review`, then fix or propose.
-- `/itto-skills:review-simplicity`: review only its simplicity: special cases, tangled conditions, needless layers.
-- `/itto-skills:review-bugs`: review only whether it works and is safe: bugs, breakage elsewhere, security.
+- `/itto-skills:review-simplicity`: review only whether a code change is as simple as it could be: special cases, tangled conditions, needless layers.
+- `/itto-skills:review-bugs`: review only whether a code change works and is safe: bugs, breakage elsewhere, security.
 - `/itto-skills:attack`: have a subagent find what is wrong with a draft.
 - `/itto-skills:proofread`: proofread a document.
 - `/itto-skills:dig`: explain something by going down into its background and coming back up.
+- `/itto-skills:reflect`: turn what went wrong or was learned in a conversation into changes to the skills and rules.
 - Naming rules, and when to attack and proofread drafts, added to every session by a `SessionStart` hook.
 
 The skills are in `skills/`, and the rules are in `naming.md`, `writing.md` and `simplicity.md`. `simplicity.md` is read only by the skills that use it.
 
-Some of these are based on other people's work: see `THIRD_PARTY_NOTICES.md`.
+Some of the skills and rules are based on other people's work: see `THIRD_PARTY_NOTICES.md`.
 
 ## Install
 

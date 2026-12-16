@@ -5,7 +5,10 @@ Parts of this repository are based on the work below.
 ## pstack
 
 `simplicity.md` and `skills/review-simplicity` are based on the skill
-`thermo-nuclear-code-quality-review`, and `skills/review-bugs` on `thermo-nuclear-review`.
+`thermo-nuclear-code-quality-review`, `skills/review-bugs` on `thermo-nuclear-review` and
+`blast-radius`, and `skills/reflect` on `reflect`. Confirming the goal and proving the key
+fact in `skills/design` and `skills/spec` are based on `in-your-own-words` and
+`blast-radius`.
 
 ```
 MIT License

@@ -15,13 +15,18 @@ With no argument, start from what was just being discussed. If that is not clear
 
 ## Each turn
 
-1. **Show the path** if it has more than one topic or anything is waiting, with the topic
-   each waiting one belongs to:
+1. **Show the path** as a tree, once it has more than one topic or anything is waiting:
 
    ```
-   畳み込み → 内積 → ベクトル ← 今ここ
-   あとで: フィルタ（畳み込み）
+     畳み込み
+     ├─ 内積
+   ▶ │  └─ ベクトル
+     └─ フィルタ（あとで）
    ```
+
+   `▶` marks the current topic, always in the leftmost column. A waiting topic is marked
+   （あとで） under the topic it belongs to. A finished one gets `✓`, and once it is
+   finished, leave out the topics below it.
 
 2. **Explain the current topic briefly**, the image first: what it is for, then a picture
    of it with small concrete values, then how it works, and only then its terms and

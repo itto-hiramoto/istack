@@ -10,8 +10,8 @@ simpler version it missed. It reports and edits nothing.
 
 1. **Take the scope** from `/itto-skills:review`, or decide it as step 1 of
    `../review/SKILL.md` says.
-2. **Run one subagent** that did not write the code, and forbid it to edit anything. It
-   knows nothing of this conversation. Give it:
+2. **Run one subagent** that did not write the code, with the limits for subagents in
+   `../../approval.md`. It knows nothing of this conversation. Give it:
    - the commands that show the diff, and the repository's path;
    - the absolute paths of this plugin's `simplicity.md` and `naming.md`, to read in full;
    - what the change is for, and the agreed design if there is one;

@@ -1,6 +1,6 @@
 ---
 name: proofread
-description: Proofread (添削) a document so that a first-time reader understands it reading from the top — order, background and reasons, duplication — then fix the Japanese wording with the natural-japanese skill. Use when the user asks to proofread, 添削, 校正 or 推敲 a document, as the proofreading step of /itto-skills:spec and /itto-skills:design, and without being asked, once, before showing the user (or, if it is not shown, before publishing) text that people outside this conversation will read: an issue, a pull request description, a report, meeting material, shared documentation, and, for wording only, a review comment or a reply to someone else. Not for commit messages, replies to the user in this chat, code comments or private notes.
+description: Proofread (添削) a document so that a first-time reader understands it reading from the top — order, background and reasons, duplication — then fix the Japanese wording with the natural-japanese skill. Use when the user asks to proofread, 添削, 校正 or 推敲 a document, as the proofreading step of /itto-skills:spec and /itto-skills:design, and without being asked, once, before showing the user text that people outside this conversation will read: an issue, a pull request description, a report, meeting material, shared documentation, and, for wording only, a review comment or a reply to someone else. Not for commit messages, replies to the user in this chat, code comments or private notes.
 ---
 
 # Proofread
@@ -18,7 +18,7 @@ For a short text, such as a review comment or a reply, do only steps 1, 5 and 6.
 
 1. **Keep the original**, so that every change can be shown and undone. Copy the text to
    the scratchpad before the first edit, also when git tracks the file: it may hold
-   changes that are not committed yet.
+   changes that are not committed yet. If `/itto-skills:attack` already kept one, use that.
 2. **Read it once from the top as a first-time reader.** Note every place you had to
    stop: a term used before it is explained, a reference to something further down, a
    detail before the overview it belongs to, a step whose purpose is unclear. Fix the
@@ -54,6 +54,6 @@ For a short text, such as a review comment or a reply, do only steps 1, 5 and 6.
    characters in color.
 
    If the calling skill shows the text itself, do not show it twice: add these to what it
-   shows. If it never shows the text, continue, and report them with its result.
+   shows.
 7. **Undo what the user names** by its number, from the original. Keep the other changes,
    and check that the sentences around it still fit.

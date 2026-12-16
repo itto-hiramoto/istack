@@ -1,7 +1,7 @@
 {
-  "name": "itto-plugins",
+  "name": "itto",
   "owner": { "name": "itto-hiramoto" },
   "plugins": [
-    { "name": "itto", "source": "./plugins/itto" }
+    { "name": "itto-skills", "source": "./" }
   ]
 }

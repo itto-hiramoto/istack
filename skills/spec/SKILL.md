@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, attack it with /itto:attack, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design a new project that has no agreed spec yet. Not needed for a change to an existing project that an issue describes: use /itto:design.
+description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, attack it with /itto-skills:attack, and finish with /itto-skills:proofread. Use when the user asks for a spec or 仕様書, or wants to design a new project that has no agreed spec yet. Not needed for a change to an existing project that an issue describes: use /itto-skills:design.
 ---
 
 # Spec
@@ -15,7 +15,7 @@ spec if either holds:
 - more than one part depends on it;
 - changing it changes what the output means (the model), not only its accuracy or speed.
 
-Anything else is decided in the design of the step that needs it (`/itto:design`).
+Anything else is decided in the design of the step that needs it (`/itto-skills:design`).
 
 The goal is a spec the user agrees to, not a file. For a task small enough to specify,
 design and implement in one session, write it in the conversation. Write a file only
@@ -49,7 +49,7 @@ added.
      has one step;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
-4. **Review the draft with `/itto:attack`**, giving it the sources from step 2. Add
+4. **Review the draft with `/itto-skills:attack`**, giving it the sources from step 2. Add
    these checks:
    - check that a reader new to the project gets the overview at a glance;
    - flag any decision that meets neither criterion above: it belongs in the design of
@@ -60,6 +60,6 @@ added.
 
    Add the tag [詳細すぎ] for decisions that belong in a design. Anything that changes
    what is built is the user's decision.
-5. **Finish with `/itto:proofread`.** When it shows the user the result, include what
+5. **Finish with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
-   after the user agrees. Then take the first step to `/itto:design`.
+   after the user agrees. Then take the first step to `/itto-skills:design`.

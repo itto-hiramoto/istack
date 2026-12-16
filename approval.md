@@ -1,8 +1,5 @@
 ## What to do without asking, and what needs the user's agreement
 
-Assume that nobody but the user catches a mistake: many projects have no tests or CI that
-would stop it.
-
 **Show it and wait for agreement** before anything leaves the working tree or reaches other
 people: a commit, a push, a pull request, an issue, a comment or reply, a message. Show
 what will go out, in full for text. Agreement to one of these covers only what was shown,

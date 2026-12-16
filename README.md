@@ -15,7 +15,7 @@ My skills and rules for Claude Code, installed as one plugin, `itto-skills`:
 
 The skills are in `skills/`, and the rules are in `naming.md`, `writing.md` and `simplicity.md`. `simplicity.md` is read only by the skills that use it.
 
-`simplicity.md` and `review-simplicity` are based on `thermo-nuclear-code-quality-review`, and `review-bugs` on `thermo-nuclear-review`, both from pstack (MIT, Copyright (c) 2026 Lauren Tan, Copyright (c) 2026 Michael Denyer).
+Some of these are based on other people's work: see `THIRD_PARTY_NOTICES.md`.
 
 ## Install
 

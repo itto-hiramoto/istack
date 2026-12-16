@@ -1,13 +1,13 @@
 ---
 name: review-bugs
-description: Review only whether a code change works and is safe (バグ, 影響範囲, セキュリティ) — bugs, breakage of code that uses what changed, also in other repositories, security holes, features shown to the wrong people, and changed setup or release steps — with a subagent. Use when the user asks to look for bugs, side effects or security problems in a change, and as part of /itto-skills:review. Not for simplicity (/itto-skills:review-simplicity).
+description: Review only whether a code change works and is safe (バグ, 影響範囲, セキュリティ) — bugs, breakage of code that uses what changed, also in other repositories, security holes, features shown to the wrong people, and changed setup or release steps — with a subagent. Use when the user asks to look for bugs, side effects or security problems in a change, and as part of /istack:review. Not for simplicity (/istack:review-simplicity).
 ---
 
 # Review bugs
 
 Finds what a change breaks, in itself and elsewhere. It reports and edits nothing.
 
-1. **Take the scope** from `/itto-skills:review`, or decide it as step 1 of
+1. **Take the scope** from `/istack:review`, or decide it as step 1 of
    `../review/SKILL.md` says.
 2. **Run one subagent** that did not write the code, with the limits for subagents in
    `../../approval.md`. It knows nothing of this conversation. Give it:
@@ -52,4 +52,4 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
 3. **Check each finding yourself**: follow it in the code or reproduce it, and drop the
    ones that do not hold.
 4. **Hand the findings, the fact the change is safe because of and the open points to
-   `/itto-skills:review`**, or report them to the user if it did not call this skill.
+   `/istack:review`**, or report them to the user if it did not call this skill.

@@ -47,13 +47,16 @@ be tiny.
 1. **Read the spec** for the step being designed. For an issue, read its comments too,
    and the existing code it touches. If it does not say what must work when the change is
    done and how to check it, ask the user, one decision at a time.
-2. **Check feasibility.** Where the design depends on an external library or format,
+2. **Find the simplest structure** that meets the spec, by the rules in
+   `../../simplicity.md`. If the problem arises outside the step, for example in another
+   repository, tell the user before designing around it.
+3. **Check feasibility.** Where the design depends on an external library or format,
    install the pinned version in the scratchpad and confirm the needed data is
    reachable. What you learn about *how* goes into the implementation, not the design.
-3. **Write the draft**, in the conversation or, if it will become a file, in the
+4. **Write the draft**, in the conversation or, if it will become a file, in the
    scratchpad: the types, names, signatures and contracts above, and nothing else.
-4. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code
-   the step touches and anything from step 2. Add these checks:
+5. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code
+   the step touches and anything from step 3. Add these checks:
    - check every input and output in the spec is covered by some signature;
    - check the tests and CI checks, or the checks by hand, cover every contract and the
      spec's checks for the step;
@@ -64,11 +67,13 @@ be tiny.
      to the user if there is none;
    - ask "what breaks if this is deleted?" of every type, field, parameter and function
      too;
+   - check the design against `../../simplicity.md`, and look for a simpler structure that
+     meets the same spec;
    - check every name against the naming rules in this plugin's `naming.md`.
 
-   Add the tag [実装の混入] for implementation that leaked in. Anything that changes the
-   spec is the user's decision.
-5. **Proofread with `/itto-skills:proofread`.** When it shows the user the result, include what
+   Add the tags [実装の混入] for implementation that leaked in and [複雑] for needless complexity.
+   Anything that changes the spec is the user's decision.
+6. **Proofread with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
-6. **Hand it to `/itto-skills:implement`** once the user agrees.
+7. **Hand it to `/itto-skills:implement`** once the user agrees.

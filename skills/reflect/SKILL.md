@@ -24,13 +24,15 @@ rules that were in use. It proposes; the user decides.
    to miss, instead of saying it twice.
 3. **Choose one place for each.** Prefer a change to an existing text over a new one, and
    replacing a sentence over adding one:
-   - a check that a script, hook or test can do: that check, not a rule;
+   - something a script, hook or test can check: add that check instead of a rule;
    - how one kind of task is done: the skill for it;
-   - something that holds for all work: the rule files or the user's `CLAUDE.md`;
+   - something that holds for all work: the rule files that are loaded every session, or
+     the user's `CLAUDE.md`;
    - something about one project: that project's `AGENTS.md` or `CLAUDE.md`.
 4. **Propose to the user**, the most useful first: what happened, the change as exact
    text, and the file. List what was dropped, each with its reason in a few words. Change
    nothing before the user agrees.
 5. **Make the agreed changes** where the text is maintained. For a plugin this is its
-   source repository, not the installed copy, which the next update overwrites. Keep
-   names, project details and anything confidential from the conversation out of it.
+   source repository, not the installed copy, which the next update overwrites. Project
+   details go only into that project's own files; personal names and anything confidential
+   go into none.

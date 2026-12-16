@@ -30,10 +30,10 @@ covers what the first working end-to-end version needs, and is extended as featu
 added.
 
 1. **Understand the goal with the user.** Ask, one decision at a time, until you can
-   state the result in one sentence. Say it to the user in your own words, with the
-   problem it solves, and go on only when they confirm it. Explain unfamiliar domain
-   concepts from basics with small numeric examples. Do not decide for the user what they
-   want.
+   state the result in one sentence. Explain unfamiliar domain concepts from basics
+   with small numeric examples. Do not decide for the user what they want. Then say the
+   result and the problem it solves in your own words, and go on only when the user
+   confirms it.
 2. **Check facts before writing them.** For each external tool, library and data
    source the spec names: its role, version and license. Read the source or run it.
 3. **Write the draft**, in the conversation or, if it will become a file, in the

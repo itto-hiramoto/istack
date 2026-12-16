@@ -21,12 +21,12 @@ Runs three reviews on the same change and turns their findings into one result.
 4. **Sort them:**
    - **fix**: stays within the agreed design and the code the change touches. Apply it
      only if the user asked for fixes or `/itto-skills:implement` called this skill, then run
-     the project's checks again;
+     the project's checks again. Otherwise report it as ready to fix;
    - **propose**: changes the design, the intended behavior, or code outside the change.
      The user decides. A change to the design goes back to `/itto-skills:design`.
 
    In someone else's pull request, only propose, and post nothing unless the user asks.
 5. **Report to the user**: first whether the change is ready to merge and, if not, what
    stands in the way; then what was fixed and what is proposed, the most important
-   first, each in a sentence or two with its file and line; then what could not be
-   checked.
+   first, each in a sentence or two with its file and line; then the fact the change is
+   safe because of, and what could not be checked.

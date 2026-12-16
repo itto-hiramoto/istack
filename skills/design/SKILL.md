@@ -54,9 +54,9 @@ be tiny.
 3. **Find the simplest structure** that meets the spec, by the rules in
    `../../simplicity.md`. If the problem arises outside the step, for example in another
    repository, tell the user before designing around it.
-4. **Check what the design depends on.** Where the design depends on an external library or format,
-   install the pinned version in the scratchpad and confirm the needed data is
-   reachable. What you learn about *how* goes into the implementation, not the design.
+4. **Check what the design depends on.** For an external library or format, install the
+   pinned version in the scratchpad and confirm the needed data is reachable. What you
+   learn about *how* goes into the implementation, not the design.
 
    In existing code, also find the fact the design depends on most, such as "nothing else
    calls this" or "these two errors can be told apart". Prove it by running the code where

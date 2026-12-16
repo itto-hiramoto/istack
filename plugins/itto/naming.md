@@ -39,7 +39,7 @@ it unasked.
 **Tell similar things apart at a glance.** This comes before keeping names short.
 
 - When the same kind of value exists for several things in one scope, every name says
-  which thing it belongs to, with the difference first: `input_x`, `output_x`,
-  `kernel_x`, with no bare `x` among them.
+  which thing it belongs to, with the difference first: `input_width_px` and
+  `output_width_px`, with no bare `width_px` beside them.
 - One word has one meaning in a project. If `radius` could be the curvature or the
   aperture, write `curvature_radius_mm` and `aperture_radius_mm`.

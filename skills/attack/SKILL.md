@@ -31,4 +31,4 @@ Finds what is wrong with a draft before its readers do.
    concludes is the user's decision: bring it to them rather than applying it.
 4. **Report to the user** what changed, including corrected facts, and what they need to
    decide. If the text will also be proofread, do not report yet: run `/itto-skills:proofread`
-   and include this in what its last step shows.
+   and include this in what it shows the user.

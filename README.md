@@ -1,10 +1,8 @@
 # istack
 
-My skills and rules for Claude Code. Understand it before shipping it.
+Claude Code skills and rules for any codebase, from legacy to modern. Ship only what you understand.
 
-Made to work in legacy projects too, where there may be no tests and no CI to catch a mistake:
-
-- **It does not need tests or CI.** Where a project has none, the design says how to check the change by hand instead of adding them.
+- **It works with or without tests and CI.** Where a project has them, the design says which to add. Where it has none, the design says how to check the change by hand.
 - **You see everything before it goes out.** Claude stops for your agreement before it commits, pushes or posts.
 
 ## How it works

@@ -1,6 +1,6 @@
 ---
 name: review
-description: Review a code change as a whole (レビュー) — its simplicity with /itto-skills:review-simplicity, its bugs and side effects with /itto-skills:review-bugs, and Claude Code's built-in /code-review — then fix what the user chooses. Use when the user asks to review a branch, a pull request or uncommitted changes without naming one kind of review, and as the review step of /itto-skills:implement. Not for documents (/itto-skills:attack).
+description: Review a code change as a whole (レビュー) — its simplicity with /istack:review-simplicity, its bugs and side effects with /istack:review-bugs, and Claude Code's built-in /code-review — then fix what the user chooses. Use when the user asks to review a branch, a pull request or uncommitted changes without naming one kind of review, and as the review step of /istack:implement. Not for documents (/istack:attack).
 ---
 
 # Review
@@ -11,7 +11,7 @@ Runs three reviews on the same change and turns their findings into one result.
    against the branch it will be merged into, fetched first, including uncommitted
    changes. For a pull request, read its diff and files without checking it out.
 2. **Run the three reviews** with that scope:
-   - `/itto-skills:review-simplicity` and `/itto-skills:review-bugs`. Start both
+   - `/istack:review-simplicity` and `/istack:review-bugs`. Start both
      subagents before waiting for either;
    - Claude Code's built-in `/code-review`, as a second look for bugs. Tell it the scope,
      including uncommitted changes, and leave out `--fix` and `--comment`: the
@@ -21,7 +21,7 @@ Runs three reviews on the same change and turns their findings into one result.
 4. **Sort them:**
    - **ready to fix**: stays within the agreed design and the code the change touches;
    - **needs a decision**: changes the design, the intended behavior, or code outside the
-     change. A change to the design goes back to `/itto-skills:design`.
+     change. A change to the design goes back to `/istack:design`.
 5. **Report to the user and stop.** Say first whether the change is ready to merge and, if
    not, what stands in the way. Then list the findings of both kinds, numbered through,
    the most important first, each in a sentence or two with its file and line, the remedy

@@ -1,6 +1,6 @@
 ---
 name: attack
-description: Have a subagent attack a draft (批判的レビュー, 敵対的検証) — wrong facts, contradictions, things that can be deleted, things that are missing — then apply its findings with judgment. Use when the user asks to attack, 叩く or 批判的にレビュー a document or plan, as the review step of /itto-skills:spec and /itto-skills:design, and without being asked, once, before showing the user a draft issue. For other documents, only when asked. Not for reviewing code changes.
+description: Have a subagent attack a draft (批判的レビュー, 敵対的検証) — wrong facts, contradictions, things that can be deleted, things that are missing — then apply its findings with judgment. Use when the user asks to attack, 叩く or 批判的にレビュー a document or plan, as the review step of /istack:spec and /istack:design, and without being asked, once, before showing the user a draft issue. For other documents, only when asked. Not for reviewing code changes.
 ---
 
 # Attack
@@ -34,5 +34,5 @@ Finds what is wrong with a draft before its readers do.
    If the user or someone else wrote the text, change nothing yet: show every finding that
    holds, numbered, and apply the ones they choose.
 5. **Report to the user** what changed, including corrected facts, and what they need to
-   decide. If the text will also be proofread, do not report yet: run `/itto-skills:proofread`
+   decide. If the text will also be proofread, do not report yet: run `/istack:proofread`
    and include this in what it shows the user.

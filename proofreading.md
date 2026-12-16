@@ -1,10 +1,10 @@
 ## Text that people outside this conversation will read
 
 Before showing the user a draft of such text (an issue, a pull request description, a
-report, meeting material, shared documentation), run `/itto-skills:proofread` on it once, also
-when another skill is producing it. For an issue, run `/itto-skills:attack` first.
+report, meeting material, shared documentation), run `/istack:proofread` on it once, also
+when another skill is producing it. For an issue, run `/istack:attack` first.
 
-Short texts (a review comment, a reply to someone else) get `/itto-skills:proofread` too, which
+Short texts (a review comment, a reply to someone else) get `/istack:proofread` too, which
 then fixes only the wording.
 
 Do not run either again after the user has approved the text: what is published must be

@@ -1,6 +1,6 @@
 ---
 name: design
-description: Write the design (設計書) of one step of a spec, or of a change agreed in an issue or in the conversation — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — attack it with /itto:attack, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component or a change before implementing it, including from an issue. Not for a small fix that changes nothing visible from outside the part it is in.
+description: Write the design (設計書) of one step of a spec, or of a change agreed in an issue or in the conversation — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — attack it with /itto:attack, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component or a change before implementing it, including from an issue.
 ---
 
 # Design

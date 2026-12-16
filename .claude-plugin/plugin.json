@@ -1,4 +1,5 @@
 {
   "name": "istack",
-  "description": "Skills and rules for designing, implementing, reviewing and writing with Claude Code. Understand it before shipping it."
+  "description": "Skills and rules for designing, implementing, reviewing and writing with Claude Code. Understand it before shipping it.",
+  "license": "MIT"
 }

@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, attack it with /itto:attack, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
+description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, attack it with /itto:attack, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design a new project that has no agreed spec yet. Not needed for a change to an existing project that an issue describes: use /itto:design.
 ---
 
 # Spec

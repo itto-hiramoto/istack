@@ -1,6 +1,6 @@
 ---
 name: design
-description: Write the design (設計書) of one step of a spec, or of a change agreed in an issue or in the conversation — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — attack it with /itto:attack, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component or a change before implementing it, including from an issue.
+description: Write the design (設計書) of one step of a spec, or of a change agreed in an issue or in the conversation — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — attack it with /itto-skills:attack, proofread it with /itto-skills:proofread, then hand it to /itto-skills:implement. Use when the user asks to design (設計) a component or a change before implementing it, including from an issue.
 ---
 
 # Design
@@ -37,7 +37,7 @@ The goal is a design the user agrees to, not a file. For a task small enough to 
 and implement in one session, write it in the conversation and implement it right after
 the user agrees. Write a file only when the design must outlive the session.
 
-If a new project has no agreed spec, write one first with `/itto:spec`. A change to an
+If a new project has no agreed spec, write one first with `/itto-skills:spec`. A change to an
 existing project does not need one. The design is minimal: no type, field, parameter or
 function that the spec does not need.
 
@@ -52,7 +52,7 @@ be tiny.
    reachable. What you learn about *how* goes into the implementation, not the design.
 3. **Write the draft**, in the conversation or, if it will become a file, in the
    scratchpad: the types, names, signatures and contracts above, and nothing else.
-4. **Review the draft with `/itto:attack`**, giving it the spec, the existing code
+4. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code
    the step touches and anything from step 2. Add these checks:
    - check every input and output in the spec is covered by some signature;
    - check the tests and CI checks, or the checks by hand, cover every contract and the
@@ -68,7 +68,7 @@ be tiny.
 
    Add the tag [実装の混入] for implementation that leaked in. Anything that changes the
    spec is the user's decision.
-5. **Proofread with `/itto:proofread`.** When it shows the user the result, include what
+5. **Proofread with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
-6. **Hand it to `/itto:implement`** once the user agrees.
+6. **Hand it to `/itto-skills:implement`** once the user agrees.

@@ -28,8 +28,8 @@ it unasked.
 
 **Make it as short as its scope allows.**
 
-- The wider a name is used, the more it says: `i` in a loop of a few lines,
-  `building_count` across a long function or a file.
+- The wider the scope, the more the name says: `i` in a loop of a few lines,
+  `building_count` in a long function or a whole file.
 - Shorten by dropping words, not letters: `customer_id`, not `cstmr_id`. Use only
   abbreviations that people outside the project know, such as `id` and `url`.
 - Leave out what the context already says: `Project.name`, not `Project.project_name`.

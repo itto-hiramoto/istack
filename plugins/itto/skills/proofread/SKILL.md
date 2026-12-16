@@ -1,6 +1,6 @@
 ---
 name: proofread
-description: Proofread (添削) a document so that a first-time reader understands it reading from the top — order, background and reasons, duplication — then fix the Japanese wording with the natural-japanese skill. Use when the user asks to proofread, 添削, 校正 or 推敲 a document, and as the proofreading step of /itto:spec and /itto:design.
+description: Proofread (添削) a document so that a first-time reader understands it reading from the top — order, background and reasons, duplication — then fix the Japanese wording with the natural-japanese skill. Use when the user asks to proofread, 添削, 校正 or 推敲 a document, as the proofreading step of /itto:spec and /itto:design, and without being asked, once, before showing the user (or, if it is not shown, before publishing) text that people outside this conversation will read: an issue, a pull request description, a report, meeting material, shared documentation, and, for wording only, a review comment or a reply to someone else. Not for commit messages, replies to the user in this chat, code comments or private notes.
 ---
 
 # Proofread
@@ -10,6 +10,11 @@ from the top down.
 
 Do not add facts, opinions or certainty the document does not have. A change that
 alters the meaning is a proposal for the user, not an edit.
+
+Keep the structure, headings and fixed lines that a template or the calling skill
+requires, even where a step below says otherwise.
+
+For a short text, such as a review comment or a reply, do only steps 4 and 5.
 
 1. **Read it once from the top as a first-time reader.** Note every place you had to
    stop: a term used before it is explained, a reference to something further down, a
@@ -25,4 +30,6 @@ alters the meaning is a proposal for the user, not an edit.
 4. **Wording.** For Japanese, apply the natural-japanese skill (quick mode unless the
    user asks for more). Keep the document's terms consistent: one thing, one word.
 5. **Show the user** the result and, separately, any change that alters meaning or
-   needs their decision.
+   needs their decision. If the calling skill shows the text itself, do not show it
+   twice: add these to what it shows. If it never shows the text, continue, and report
+   them with its result.

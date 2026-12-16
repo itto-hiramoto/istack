@@ -1,6 +1,6 @@
 ---
 name: spec
-description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, have a subagent attack it, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
+description: Write or revise the spec (仕様書) of a project with the user — the decisions every part builds on (shared conventions and the model that fixes what the output means), readable at a glance — keeping v1 minimal, attack it with /itto:attack, and finish with /itto:proofread. Use when the user asks for a spec or 仕様書, or wants to design something that has no agreed spec yet.
 ---
 
 # Spec
@@ -49,19 +49,17 @@ added.
      has one step;
    - what v1 does not do (every extra that came up goes here, not into v1);
    - known limitations of the v1 result.
-4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file)
-   and the sources from step 2, and forbid it to edit them. Ask it to:
+4. **Review the draft with `/itto:attack`**, giving it the sources from step 2. Add
+   these checks:
    - check that a reader new to the project gets the overview at a glance;
    - flag any decision that meets neither criterion above: it belongs in the design of
      the step that needs it;
-   - find contradictions between sections and with the cited sources;
-   - for every feature and sentence, ask "what breaks if this is deleted?" and
-     recommend deletion or moving to "does not do" if nothing concrete does;
-   - check every name against the naming rules in this plugin's `naming.md`;
-   - report terse findings tagged [誤り] / [詳細すぎ] / [削除/簡略化] / [欠落] with
-     evidence.
-5. **Apply findings with judgment.** Anything that changes what is built is the user's
-   decision: bring it to them rather than applying it.
-6. **Finish with `/itto:proofread`.** When it shows the user the result, include what
+   - ask "what breaks if this is deleted?" of every feature too; one that can go moves
+     to "does not do";
+   - check every name against the naming rules in this plugin's `naming.md`.
+
+   Add the tag [詳細すぎ] for decisions that belong in a design. Anything that changes
+   what is built is the user's decision.
+5. **Finish with `/itto:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
    after the user agrees. Then take the first step to `/itto:design`.

@@ -1,6 +1,6 @@
 ---
 name: design
-description: Write the design (設計書) of one step of a spec — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — have a subagent attack it, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component before implementing it.
+description: Write the design (設計書) of one step of a spec — the detailed decisions the step needs inside the parts it touches: data structures, names of types and interfaces, function signatures and contracts, not implementation — attack it with /itto:attack, proofread it with /itto:proofread, then hand it to /itto:implement. Use when the user asks to design (設計) a component before implementing it.
 ---
 
 # Design
@@ -40,8 +40,8 @@ be tiny.
    reachable. What you learn about *how* goes into the implementation, not the design.
 3. **Write the draft**, in the conversation or, if it will become a file, in the
    scratchpad: the types, names, signatures and contracts above, and nothing else.
-4. **Adversarial review by a subagent.** Give it the draft (inline if it is not a file),
-   the spec and anything from step 2, and forbid it to edit them. Ask it to:
+4. **Review the draft with `/itto:attack`**, giving it the spec and anything from
+   step 2. Add these checks:
    - check every input and output in the spec is covered by some signature;
    - check the tests and CI checks cover every contract and the spec's checks for the
      step;
@@ -49,14 +49,13 @@ be tiny.
      defined outcome;
    - flag implementation that leaked into the design;
    - flag any decision that meets the spec's criteria: it belongs in the spec;
-   - for every type, field, parameter and function, ask "what breaks if this is
-     deleted?" and recommend deletion if nothing concrete does;
-   - check every name against the naming rules in this plugin's `naming.md`;
-   - report terse findings tagged [誤り] / [実装の混入] / [削除/簡略化] / [欠落] with
-     evidence.
-5. **Apply findings with judgment.** Anything that changes the spec is the user's
-   decision.
-6. **Proofread with `/itto:proofread`.** When it shows the user the result, include what
+   - ask "what breaks if this is deleted?" of every type, field, parameter and function
+     too;
+   - check every name against the naming rules in this plugin's `naming.md`.
+
+   Add the tag [実装の混入] for implementation that leaked in. Anything that changes the
+   spec is the user's decision.
+5. **Proofread with `/itto:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
-7. **Hand it to `/itto:implement`** once the user agrees.
+6. **Hand it to `/itto:implement`** once the user agrees.

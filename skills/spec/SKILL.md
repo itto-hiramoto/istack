@@ -56,10 +56,13 @@ added.
      the step that needs it;
    - ask "what breaks if this is deleted?" of every feature too; one that can go moves
      to "does not do";
+   - check the division into parts, and what passes between them, against
+     `../../simplicity.md`: above all, flag a part or convention that exists only to work
+     around another part;
    - check every name against the naming rules in this plugin's `naming.md`.
 
-   Add the tag [詳細すぎ] for decisions that belong in a design. Anything that changes
-   what is built is the user's decision.
+   Add the tags [詳細すぎ] for decisions that belong in a design and [複雑] for needless complexity.
+   Anything that changes what is built is the user's decision.
 5. **Finish with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
    after the user agrees. Then take the first step to `/itto-skills:design`.

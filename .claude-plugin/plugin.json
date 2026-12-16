@@ -1,4 +1,4 @@
 {
   "name": "istack",
-  "description": "Skills for writing a spec, designing and implementing its steps or a change from an issue, reviewing code changes, attacking and proofreading drafts, explaining something through its background, and improving the skills from what a session showed; naming, proofreading and approval rules loaded at session start"
+  "description": "Skills and rules for designing, implementing, reviewing and writing with Claude Code. Understand it before shipping it."
 }

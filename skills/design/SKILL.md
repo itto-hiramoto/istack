@@ -59,9 +59,9 @@ be tiny.
    learn about *how* goes into the implementation, not the design.
 
    In existing code, also find the fact the design depends on most, such as "nothing else
-   calls this" or "these two errors can be told apart". Prove it by running the code where
-   that is safe, otherwise by reading it, including other repositories and open pull
-   requests. If it stays unproven, the draft says so.
+   calls this" or "these two errors can be told apart". Prove it by running the code if
+   `../../approval.md` allows it without asking, otherwise by reading it, including
+   other repositories and open pull requests. If it stays unproven, the draft says so.
 5. **Write the draft**, in the conversation or, if it will become a file, in the
    scratchpad: the types, names, signatures and contracts above, and nothing else.
 6. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code

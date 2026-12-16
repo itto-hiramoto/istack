@@ -67,4 +67,5 @@ added.
    complexity. Anything that changes what is built is the user's decision.
 5. **Finish with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the spec becomes a file, commit it only
-   after the user agrees. Then take the first step to `/itto-skills:design`.
+   after the user agrees. Then say what the first step is and ask whether to start it with
+   `/itto-skills:design`.

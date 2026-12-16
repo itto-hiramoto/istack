@@ -11,6 +11,7 @@ My skills and rules for Claude Code, installed as one plugin, `itto-skills`:
 - `/itto-skills:attack`: have a subagent find what is wrong with a draft.
 - `/itto-skills:proofread`: proofread a document.
 - `/itto-skills:dig`: explain something by going down into its background and coming back up.
+- `/itto-skills:reflect`: turn what went wrong or was learned in a conversation into changes to the skills and rules.
 - Naming rules, and when to attack and proofread drafts, added to every session by a `SessionStart` hook.
 
 The skills are in `skills/`, and the rules are in `naming.md`, `writing.md` and `simplicity.md`. `simplicity.md` is read only by the skills that use it.

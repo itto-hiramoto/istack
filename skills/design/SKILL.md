@@ -47,16 +47,25 @@ be tiny.
 1. **Read the spec** for the step being designed. For an issue, read its comments too,
    and the existing code it touches. If it does not say what must work when the change is
    done and how to check it, ask the user, one decision at a time.
-2. **Find the simplest structure** that meets the spec, by the rules in
+2. **Confirm the goal.** Say in one or two sentences, in your own words, which problem the
+   user wants solved and what will be different afterwards, and wait for the user to
+   confirm. An issue may describe a symptom and not say what matters most. Skip this if
+   the user has already confirmed the goal, for example in an agreed spec.
+3. **Find the simplest structure** that meets the spec, by the rules in
    `../../simplicity.md`. If the problem arises outside the step, for example in another
    repository, tell the user before designing around it.
-3. **Check feasibility.** Where the design depends on an external library or format,
+4. **Check what the design depends on.** Where the design depends on an external library or format,
    install the pinned version in the scratchpad and confirm the needed data is
    reachable. What you learn about *how* goes into the implementation, not the design.
-4. **Write the draft**, in the conversation or, if it will become a file, in the
+
+   In existing code, also find the fact the design depends on most, such as "nothing else
+   calls this" or "these two errors can be told apart". Prove it by running the code where
+   that is safe, otherwise by reading it, including other repositories and open pull
+   requests. If it stays unproven, the draft says so.
+5. **Write the draft**, in the conversation or, if it will become a file, in the
    scratchpad: the types, names, signatures and contracts above, and nothing else.
-5. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code
-   the step touches and anything from step 3. Add these checks:
+6. **Review the draft with `/itto-skills:attack`**, giving it the spec, the existing code
+   the step touches and anything from step 4. Add these checks:
    - check every input and output in the spec is covered by some signature;
    - check the tests and CI checks, or the checks by hand, cover every contract and the
      spec's checks for the step;
@@ -71,9 +80,9 @@ be tiny.
      meets the same spec;
    - check every name against the naming rules in this plugin's `naming.md`.
 
-   Add the tags [実装の混入] for implementation that leaked in and [複雑] for needless complexity.
-   Anything that changes the spec is the user's decision.
-6. **Proofread with `/itto-skills:proofread`.** When it shows the user the result, include what
+   Add the tags [実装の混入] for implementation that leaked in and [複雑] for needless
+   complexity. Anything that changes the spec is the user's decision.
+7. **Proofread with `/itto-skills:proofread`.** When it shows the user the result, include what
    the review changed and the open decisions. If the design becomes a file, ask where it
    should live.
-7. **Hand it to `/itto-skills:implement`** once the user agrees.
+8. **Hand it to `/itto-skills:implement`** once the user agrees.

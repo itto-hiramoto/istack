@@ -32,6 +32,11 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
    - **gaps**: what the spec or design asks for and the change does not do, and rules of
      the project it breaks.
 
+   Then to name the fact the change is safe because of, if there is one, such as "this
+   function is only called with a saved id", and to prove it: by a harmless run of the real
+   code if possible, otherwise by the lines that show it. An unproven one is reported as
+   unproven.
+
    And to report this way:
    - only what the change causes or exposes;
    - not a breakage that is clearly the purpose of the change, unless its author seems

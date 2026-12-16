@@ -5,8 +5,7 @@ description: Proofread (添削) a document so that a first-time reader understan
 
 # Proofread
 
-What matters most: a reader who has never seen the document understands it by reading
-from the top down.
+Makes a document clear by the rules in `../../text-clarity.md`, and shows what it changed.
 
 Do not add facts, opinions or certainty the document does not have. A change that
 alters the meaning is a proposal for the user, not an edit.
@@ -14,25 +13,18 @@ alters the meaning is a proposal for the user, not an edit.
 Keep the structure, headings and fixed lines that a template or the calling skill
 requires, even where a step below says otherwise.
 
-For a short text, such as a review comment or a reply, do only steps 1, 5 and 6.
+For a short text, such as a review comment or a reply, do only steps 1, 4 and 5.
 
 1. **Keep the original**, so that every change can be shown and undone. Copy the text to
    the scratchpad before the first edit, also when git tracks the file: it may hold
    changes that are not committed yet. If `/itto-skills:attack` already kept one, use that.
-2. **Read it once from the top as a first-time reader.** Note every place you had to
-   stop: a term used before it is explained, a reference to something further down, a
-   detail before the overview it belongs to, a step whose purpose is unclear. Fix the
-   order or add the missing explanation from what the document already says.
-3. **Background and reasons.** Keep a reason or piece of history in the body only if it
-   helps the reader understand what is described. If it is there only to keep a record,
-   move it to a supplement (補足) at the end, or out of the document if the project
-   keeps such records elsewhere (for example commit messages).
-4. **Remove duplication.** State each fact once, in the place closest to what it
-   describes. Elsewhere, refer to it or drop it. This includes facts repeated across
-   files.
-5. **Wording.** For Japanese, apply the natural-japanese skill (quick mode unless the
-   user asks for more). Keep the document's terms consistent: one thing, one word.
-6. **Show the user** the result and what changed. Compare with the original instead of
+2. **Read it once from the top as a first-time reader**, and note every place you had to
+   stop.
+3. **Check it against every rule in `../../text-clarity.md`** and fix what you found here
+   and in step 2. Take a missing explanation from what the document already says.
+4. **Wording.** For Japanese, apply the natural-japanese skill (quick mode unless the
+   user asks for more).
+5. **Show the user** the result and what changed. Compare with the original instead of
    listing the changes from memory, and number the changes and groups below in one
    sequence:
    - first, one by one, every explanation that was added, and every fact, reason or
@@ -55,5 +47,5 @@ For a short text, such as a review comment or a reply, do only steps 1, 5 and 6.
 
    If the calling skill shows the text itself, do not show it twice: add these to what it
    shows.
-7. **Undo what the user names** by its number, from the original. Keep the other changes,
+6. **Undo what the user names** by its number, from the original. Keep the other changes,
    and check that the sentences around it still fit.

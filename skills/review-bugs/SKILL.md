@@ -14,6 +14,7 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
    - the commands that show the diff, and the repository's path;
    - what the change is for, and the spec, issue or agreed design;
    - the project's rules (`AGENTS.md`, `CLAUDE.md`);
+   - the absolute path of `../review/SKILL.md`, for the labels in its step 4;
    - the repositories that use this one or that it uses, and where they are;
    - what the user has already decided, so that it does not reopen it.
 
@@ -41,7 +42,7 @@ Finds what a change breaks, in itself and elsewhere. It reports and edits nothin
    - not a breakage that is clearly the purpose of the change, unless its author seems
      unaware of a consequence;
    - for each finding the file and line, the input or situation that triggers it, what
-     then happens, and how serious that is, without overstating it;
+     then happens, and its label, without overstating it;
    - nothing that rests on an open "if" that reading or running the code could settle.
      What it could not settle, including an unproven fact from above, goes in a separate
      list of open points with the reason;

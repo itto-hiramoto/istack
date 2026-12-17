@@ -6,7 +6,8 @@ simple a spec, a design or code is, not whether it works.
 **Look first for the version where the complexity disappears.** Before improving a
 branch, flag, mode, helper or layer, ask what would make it unnecessary: another data
 structure, another part to own it, a rule that covers every case. Moving complexity
-elsewhere is not removing it.
+elsewhere is not removing it, and a cleaner version of the same idea is not enough when a
+simpler idea exists.
 
 **Fix a problem where it arises.** A special case is a branch for one status, caller,
 endpoint or value that the general rule should have covered. It usually means that
@@ -34,7 +35,8 @@ things on goes away.
 version of it, and turn logic copied to a second place into one shared function.
 
 **Put each thing in the part that owns it.** A shared part knows nothing of any
-single feature, and a part's internals do not show in what it returns.
+single feature, and a part's internals do not show in what it returns. A part that was
+self-contained does not start depending on other parts or keeping state for them.
 
 **Make types and boundaries say what is true.** A field is optional only if it can
 really be missing. A cast, `any` or silent fallback that covers an unclear guarantee is

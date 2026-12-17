@@ -18,15 +18,25 @@ Runs three reviews on the same change and turns their findings into one result.
      user decides what is fixed and posted. Check its findings in the code as well.
 3. **Merge the findings.** Join those with one cause. Where reviews disagree, read the
    code and decide; correct behavior comes before simplicity.
-4. **Sort them:**
-   - **ready to fix**: stays within the agreed design and the code the change touches;
-   - **needs a decision**: changes the design, the intended behavior, or code outside the
-     change. A change to the design goes back to `/istack:design`.
-5. **Report to the user and stop.** Say first whether the change is ready to merge and, if
-   not, what stands in the way. Then list the findings of both kinds, numbered through,
-   the most important first, each in a sentence or two with its file and line, the remedy
-   and whether you recommend it. Then the fact the change is safe because of, and what
-   could not be checked. Change nothing yet.
+4. **Label each finding**, with the labels of Google's code review guide:
+   - **Required**: must be fixed before merging. The change breaks something, is unsafe,
+     or clearly makes the code harder to follow or maintain;
+   - **Nit**: a small point of polish that may be left as it is;
+   - **Optional**: a good idea, but not needed;
+   - **FYI**: not for this change: a problem that was there before, or something to
+     consider later.
+
+   The built-in `/code-review`'s important, nit and pre-existing findings become Required,
+   Nit and FYI. Then mark each finding as **ready to fix**, if it stays within the agreed
+   design and the code the change touches, or as **needs a decision**, if it changes the
+   design, the intended behavior, or code outside the change. A change to the design goes
+   back to `/istack:design`.
+5. **Report to the user and stop.** Say first whether the change is ready to merge: it is
+   if no finding is Required. Then list the findings by label in the order above, numbered
+   through, the most important first within each label, each in a sentence or two with its
+   file and line, the remedy, whether it is ready to fix or needs a decision, and whether
+   you recommend it. Then the fact the change is safe because of, and what could not be
+   checked. Change nothing yet.
 6. **Fix what the user chooses**, then run the project's checks again and show what
    changed. In someone else's pull request, change nothing; write comments only if the
    user asks.

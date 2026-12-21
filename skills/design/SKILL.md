@@ -58,15 +58,17 @@ be tiny.
    them choose. A workaround names what will remove it, such as an issue; without that,
    treat it as permanent.
 4. **Check what the design depends on.** For an external library or format, install the
-   pinned version in the scratchpad and confirm the needed data is reachable. What you
-   learn about *how* goes into the implementation, not the design.
+   pinned version in a temporary directory outside the working directory (the scratchpad,
+   if the session has one) and confirm the needed data is reachable. What you learn about
+   *how* goes into the implementation, not the design.
 
    In existing code, also find the fact the design depends on most, such as "nothing else
    calls this" or "these two errors can be told apart". Prove it by running the code if
    `../../approval.md` allows it without asking, otherwise by reading it, including
    other repositories and open pull requests. If it stays unproven, the draft says so.
-5. **Write the draft**, in the conversation or, if it will become a file, in the
-   scratchpad: the types, names, signatures and contracts above, and nothing else.
+5. **Write the draft**, in the conversation or, if it will become a file, in a temporary
+   directory outside the working directory (the scratchpad, if the session has one): the
+   types, names, signatures and contracts above, and nothing else.
 6. **Review the draft with `/istack:attack`**, giving it the spec, the existing code
    the step touches and anything from step 4. Add these checks:
    - check every input and output in the spec is covered by some signature;

@@ -16,8 +16,9 @@ requires, even where a step below says otherwise.
 For a short text, such as a review comment or a reply, do only steps 1, 4 and 5.
 
 1. **Keep the original**, so that every change can be shown and undone. Copy the text to
-   the scratchpad before the first edit, also when git tracks the file: it may hold
-   changes that are not committed yet. If `/istack:attack` already kept one, use that.
+   a temporary directory outside the working directory (the scratchpad, if the session
+   has one) before the first edit, also when git tracks the file: it may hold changes that
+   are not committed yet. If `/istack:attack` already kept one, use that.
 2. **Read it once from the top as a first-time reader**, and note every place you had to
    stop.
 3. **Check it against every rule in `../../text-clarity.md`** and fix what you found here

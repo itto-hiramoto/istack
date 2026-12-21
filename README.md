@@ -1,9 +1,11 @@
 # istack
 
-Claude Code skills and rules for any codebase, from legacy to modern. Ship only what you understand.
+[![check](https://github.com/itto-hiramoto/istack/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/itto-hiramoto/istack/actions/workflows/check.yml)
+
+Skills and rules for Claude Code and Codex, for any codebase, from legacy to modern. Ship only what you understand.
 
 - **It works with or without tests and CI.** Where a project has them, the design says which to add. Where it has none, the design says how to check the change by hand.
-- **You see everything before it goes out.** Claude stops for your agreement before it commits, pushes or posts.
+- **You see everything before it goes out.** The agent stops for your agreement before it commits, pushes or posts.
 
 ## How it works
 
@@ -24,7 +26,7 @@ For code:
 - `/istack:spec`: write a project's spec.
 - `/istack:design`: design one step of the spec, or a change described in an issue.
 - `/istack:implement`: implement what was designed and open a pull request.
-- `/istack:review`: review a change with the two skills below and the built-in `/code-review`, then fix what you choose.
+- `/istack:review`: review a change with the two skills below and the agent's built-in review (`/code-review` in Claude Code, `codex review` in Codex), then fix what you choose.
 - `/istack:review-simplicity`: check only whether a change is as simple as it could be: special cases, tangled conditions, needless layers, comments that are hard to read.
 - `/istack:review-bugs`: check only whether a change works and is safe: bugs, breakage elsewhere, security.
 
@@ -44,28 +46,40 @@ A `SessionStart` hook adds these to every session, in every project where the pl
 
 - `naming.md`: how to name things in code.
 - `proofreading.md`: when to attack and proofread a draft.
-- `approval.md`: what Claude may do without asking, and what needs your agreement.
+- `approval.md`: what the agent may do without asking, and what needs your agreement.
 
 These are read only by the skills that use them:
 
 - `simplicity.md`: what makes code and designs simple.
 - `text-clarity.md`: what makes a text clear.
 
-All of these rules guide Claude but do not block anything. To be asked before every push, for example, also set a permission rule in Claude Code.
+All of these rules guide the agent but do not block anything. To be asked before every push, for example, also set a permission rule in Claude Code, or a rule in `~/.codex/rules/` in Codex.
 
 ## Install
+
+For Japanese text, `/istack:proofread` uses the natural-japanese skill (MIT), installed from its own marketplace. Install it along with istack.
+
+### Claude Code
 
 ```
 /plugin marketplace add itto-hiramoto/istack
 /plugin install istack@itto-hiramoto
-```
-
-For Japanese text, `/istack:proofread` uses the natural-japanese skill (MIT), installed from its own marketplace:
-
-```
 /plugin marketplace add coji/natural-japanese
 /plugin install natural-japanese@natural-japanese
 ```
+
+### Codex
+
+```
+codex plugin marketplace add itto-hiramoto/istack
+codex plugin add istack@itto-hiramoto
+codex plugin marketplace add coji/natural-japanese
+codex plugin add natural-japanese@natural-japanese
+```
+
+Codex asks you to trust the plugin's hook in your first session. Until you do, the rules above are not loaded.
+
+In Codex, call a skill with `$` in place of `/`: `$istack:design`.
 
 ## License
 

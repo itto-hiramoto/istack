@@ -53,7 +53,10 @@ be tiny.
    the user has already confirmed the goal, for example in an agreed spec.
 3. **Find the simplest structure** that meets the spec, by the rules in
    `../../simplicity.md`. If the problem arises outside the step, for example in another
-   repository, tell the user before designing around it.
+   repository, tell the user before designing around it. If it cannot be fixed there
+   now, tell them what blocks the fix and what the workaround costs until then, and let
+   them choose. A workaround names what will remove it, such as an issue; without that,
+   treat it as permanent.
 4. **Check what the design depends on.** For an external library or format, install the
    pinned version in the scratchpad and confirm the needed data is reachable. What you
    learn about *how* goes into the implementation, not the design.

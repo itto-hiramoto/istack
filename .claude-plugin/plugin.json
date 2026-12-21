@@ -1,5 +1,5 @@
 {
   "name": "istack",
-  "description": "Skills for Claude Code and Codex, for any codebase, from legacy to modern. Ship only what you understand.",
+  "description": "Agent skills for any codebase, from legacy to modern. Ship only what you understand.",
   "license": "MIT"
 }

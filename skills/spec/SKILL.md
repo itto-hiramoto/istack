@@ -36,8 +36,9 @@ added.
    confirms it.
 2. **Check facts before writing them.** For each external tool, library and data
    source the spec names: its role, version and license. Read the source or run it.
-3. **Write the draft**, in the conversation or, if it will become a file, in the
-   scratchpad. Cover only what applies:
+3. **Write the draft**, in the conversation or, if it will become a file, in a temporary
+   directory outside the working directory (the scratchpad, if the session has one).
+   Cover only what applies:
    - what the project does, in a few sentences;
    - the flow from input to output, and which tool or component does each step;
    - the technologies used and what each is used for;

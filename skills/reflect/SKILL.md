@@ -27,7 +27,8 @@ rules that were in use. It proposes; the user decides.
    - something a script, hook or test can check: add that check instead of a rule;
    - how one kind of task is done: the skill for it;
    - something that holds for all work: the rule files that are loaded every session, or
-     the user's `CLAUDE.md`;
+     the user's own instructions file (`~/.claude/CLAUDE.md` in Claude Code,
+     `~/.codex/AGENTS.md` in Codex);
    - something about one project: that project's `AGENTS.md` or `CLAUDE.md`.
 4. **Propose to the user**, the most useful first: what happened, the change as exact
    text, and the file. List what was dropped, each with its reason in a few words. Change

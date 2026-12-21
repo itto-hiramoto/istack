@@ -1,5 +1,7 @@
 # istack
 
+[![check](https://github.com/itto-hiramoto/istack/actions/workflows/check.yml/badge.svg?branch=main)](https://github.com/itto-hiramoto/istack/actions/workflows/check.yml)
+
 Skills and rules for Claude Code and Codex, for any codebase, from legacy to modern. Ship only what you understand.
 
 - **It works with or without tests and CI.** Where a project has them, the design says which to add. Where it has none, the design says how to check the change by hand.

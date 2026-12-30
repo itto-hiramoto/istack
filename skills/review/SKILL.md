@@ -9,7 +9,8 @@ Runs up to three reviews on the same change and turns their findings into one re
 
 1. **Decide the scope.** Use what the user names. Otherwise review the current branch
    against the branch it will be merged into, fetched first, including uncommitted
-   changes. For a pull request, read its diff and files without checking it out.
+   changes. For a pull request, fetch its base and head commits. Keep the
+   user's working tree unchanged. Use the same two commits for all reviews.
 2. **Run the reviews** with that scope:
    - `/istack:review-simplicity` and `/istack:review-bugs`. Start both
      subagents before waiting for either;
@@ -29,9 +30,14 @@ Runs up to three reviews on the same change and turns their findings into one re
        its findings marked P0 and P1 become Required; label those marked P2 and P3 by the
        definitions there.
 
-     If it cannot run, because the user declines or it fails, or because the scope is a
-     pull request, which step 1 does not check out, go on with the other two and report
-     it under what could not be checked.
+       For a pull request, create a temporary detached git worktree
+       at the head commit. Run `codex review --base <base-sha>`
+       there without staging any files. Remove the temporary worktree
+       when the review finishes or fails. Never force its removal.
+
+     If the user declines the built-in review or it fails, continue
+     with the other two reviews and report the reason under what
+     could not be checked.
 3. **Merge the findings.** Join those with one cause. Where reviews disagree, read the
    code and decide; correct behavior comes before simplicity.
 4. **Label each finding**, with the labels of Google's code review guide:
